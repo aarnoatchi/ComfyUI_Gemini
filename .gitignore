@@ -1,0 +1,46 @@
+# Environment variables (contains API keys - DO NOT COMMIT)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# ComfyUI specific
+output/
+temp/
+input/
+
+# Documentation builds
+docs/_build/
+
+# Internal dev notes (keep local, not for the public repo)
+HANDOFF.md
+
+# Local example assets (not for the public repo)
+image_example/
+
+# Claude Code local harness config (machine-specific)
+.claude/

@@ -1,0 +1,15 @@
+# Core Google AI SDK — IMPORTANT: use google-genai, NOT google-generativeai
+google-genai>=0.8.0
+
+# Optional but recommended for API key management via .env
+python-dotenv>=1.0.0
+
+# Connected-component labeling / hole-filling for the
+# Separate Mask Components and Garment Auto Crop nodes
+scipy>=1.10.0
+
+# Pillow, numpy, and torch are required but ship with ComfyUI already,
+# so they are intentionally left unpinned here:
+#   Pillow>=10.0.0
+#   numpy>=1.24.0
+#   torch>=2.0.0
